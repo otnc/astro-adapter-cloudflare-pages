@@ -90,7 +90,7 @@
     "skills:link": "node scripts/link-claude-skills.mjs"
   },
   "dependencies": {
-    "@astrojs/underscore-redirects": "1.0.4",
+    "@astrojs/underscore-redirects": "1.0.5",
     "@cloudflare/workers-types": "^5.20261014.1",
     "smol-toml": "^1.9.1"
   },
