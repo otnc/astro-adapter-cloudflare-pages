@@ -2,13 +2,19 @@
 
 All notable changes to this project are documented here. This file is generated from commit messages by [git-cliff](https://git-cliff.org) when the `release` workflow runs.
 
-## [0.3.1](https://github.com/otnc/astro-adapter-cloudflare-pages/releases/tag/v0.3.1) - 2026-11-21
+## [1.0.0](https://github.com/betterlib/astro-adapter-cloudflare-pages/releases/tag/v1.0.0) - 2026-12-19
+
+### Bug fixes
+
+- Update dependencies for security alerts and accept cf 1.x (#62)
+
+## [0.3.1](https://github.com/betterlib/astro-adapter-cloudflare-pages/releases/tag/v0.3.1) - 2026-11-21
 
 ### Bug fixes
 
 - Support Astro 7.4, cf 0.0.4 and later, and Miniflare 5 betas (#42)
 
-## [0.3.0](https://github.com/otnc/astro-adapter-cloudflare-pages/releases/tag/v0.3.0) - 2026-10-15
+## [0.3.0](https://github.com/betterlib/astro-adapter-cloudflare-pages/releases/tag/v0.3.0) - 2026-10-15
 
 ### Features
 
@@ -24,7 +30,7 @@ All notable changes to this project are documented here. This file is generated 
 - Unify logging and split the integration into modules (#24)
 - Split the preview entrypoint and share the Miniflare binding options (#26)
 
-## [0.2.0](https://github.com/otnc/astro-adapter-cloudflare-pages/releases/tag/v0.2.0) - 2026-10-15
+## [0.2.0](https://github.com/betterlib/astro-adapter-cloudflare-pages/releases/tag/v0.2.0) - 2026-10-15
 
 ### Features
 
@@ -40,7 +46,7 @@ All notable changes to this project are documented here. This file is generated 
 - Mention the Workers recommendation once, in a note (#17)
 - Say that the adapter also runs on Miniflare, verified by a new e2e test (#21)
 
-## [0.1.0](https://github.com/otnc/astro-adapter-cloudflare-pages/releases/tag/v0.1.0) - 2026-10-14
+## [0.1.0](https://github.com/betterlib/astro-adapter-cloudflare-pages/releases/tag/v0.1.0) - 2026-10-14
 
 ### Features
 
@@ -58,8 +64,9 @@ All notable changes to this project are documented here. This file is generated 
 - Correct cf CLI support and plan for life after Wrangler (#11)
 - Record the real Pages deployment and wrangler's --force requirement (#15)
 
-[0.3.1]: https://github.com/otnc/astro-adapter-cloudflare-pages/compare/v0.3.0...v0.3.1
-[0.3.0]: https://github.com/otnc/astro-adapter-cloudflare-pages/compare/v0.2.0...v0.3.0
-[0.2.0]: https://github.com/otnc/astro-adapter-cloudflare-pages/compare/v0.1.0...v0.2.0
-[0.1.0]: https://github.com/otnc/astro-adapter-cloudflare-pages/releases/tag/v0.1.0
+[1.0.0]: https://github.com/betterlib/astro-adapter-cloudflare-pages/compare/v0.3.1...v1.0.0
+[0.3.1]: https://github.com/betterlib/astro-adapter-cloudflare-pages/compare/v0.3.0...v0.3.1
+[0.3.0]: https://github.com/betterlib/astro-adapter-cloudflare-pages/compare/v0.2.0...v0.3.0
+[0.2.0]: https://github.com/betterlib/astro-adapter-cloudflare-pages/compare/v0.1.0...v0.2.0
+[0.1.0]: https://github.com/betterlib/astro-adapter-cloudflare-pages/releases/tag/v0.1.0
 
