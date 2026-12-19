@@ -14,13 +14,13 @@
     "wrangler",
     "cf"
   ],
-  "homepage": "https://github.com/otnc/astro-adapter-cloudflare-pages#readme",
+  "homepage": "https://github.com/betterlib/astro-adapter-cloudflare-pages#readme",
   "bugs": {
-    "url": "https://github.com/otnc/astro-adapter-cloudflare-pages/issues"
+    "url": "https://github.com/betterlib/astro-adapter-cloudflare-pages/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/otnc/astro-adapter-cloudflare-pages.git"
+    "url": "git+https://github.com/betterlib/astro-adapter-cloudflare-pages.git"
   },
   "license": "MIT",
   "author": "otoneko.",
