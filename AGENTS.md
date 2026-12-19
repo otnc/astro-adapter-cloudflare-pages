@@ -64,7 +64,7 @@ There are two separate skill directories. Do not mix them up.
 
 | Directory | Purpose | Who uses it |
 | --- | --- | --- |
-| `skills/` | Skills shipped to users of the adapter (npm tarball and `npx skills add otnc/astro-adapter-cloudflare-pages`) | Users' agents |
+| `skills/` | Skills shipped to users of the adapter (npm tarball and `npx skills add betterlib/astro-adapter-cloudflare-pages`) | Users' agents |
 | `.agents/skills/` | Third-party skills for developing this repository, managed by the [skills CLI](https://github.com/vercel-labs/skills) and pinned in `skills-lock.json` | Agents working here |
 
 Development skills to use in this repository:

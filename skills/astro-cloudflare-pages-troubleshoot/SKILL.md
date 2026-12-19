@@ -19,5 +19,5 @@ Find the cause of a build, development or runtime problem in a project that uses
 3. Check the build output: `dist/_worker.js/index.js`, `dist/_routes.json` and `dist/_redirects` must exist after `astro build`.
 4. Reproduce locally with `npx astro build && npx wrangler pages dev dist` before touching the deployed project.
 5. Match the symptom in [references/symptoms.md](references/symptoms.md) and apply the fix it names. Prefer fixing configuration over patching files in `node_modules`.
-6. If nothing matches, compare the versions with https://github.com/otnc/astro-adapter-cloudflare-pages/blob/main/docs/compat-notes.md and suggest opening an issue with a minimal reproduction.
+6. If nothing matches, compare the versions with https://github.com/betterlib/astro-adapter-cloudflare-pages/blob/main/docs/compat-notes.md and suggest opening an issue with a minimal reproduction.
 7. Ask the user before deploying, creating Cloudflare resources, rotating secrets or changing Pages project settings. Never print or commit secrets, tokens or account IDs.

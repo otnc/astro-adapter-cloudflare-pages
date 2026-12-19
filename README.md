@@ -3,8 +3,8 @@
 > Astro adapter for deploying on-demand rendered sites to Cloudflare Pages or Miniflare (Astro 6, 7 or later)
 
 [![npm](https://img.shields.io/npm/v/astro-adapter-cloudflare-pages)](https://www.npmjs.com/package/astro-adapter-cloudflare-pages)
-[![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/otnc/astro-adapter-cloudflare-pages/ci.yml?branch=main)](https://github.com/otnc/astro-adapter-cloudflare-pages/actions)
-[![GitHub](https://img.shields.io/github/license/otnc/astro-adapter-cloudflare-pages)](https://github.com/otnc/astro-adapter-cloudflare-pages/blob/main/LICENSE)
+[![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/betterlib/astro-adapter-cloudflare-pages/ci.yml?branch=main)](https://github.com/betterlib/astro-adapter-cloudflare-pages/actions)
+[![GitHub](https://img.shields.io/github/license/betterlib/astro-adapter-cloudflare-pages)](https://github.com/betterlib/astro-adapter-cloudflare-pages/blob/main/LICENSE)
 [![Node](https://img.shields.io/node/v/astro-adapter-cloudflare-pages)](https://www.npmjs.com/package/astro-adapter-cloudflare-pages)
 
 This is an **unofficial, community** adapter. It is not affiliated with or endorsed by Astro or Cloudflare. The official [`@astrojs/cloudflare`](https://docs.astro.build/en/guides/integrations-guide/cloudflare/) adapter dropped Cloudflare Pages support in v13 and targets Cloudflare Workers.
@@ -296,7 +296,7 @@ The official adapter replaces `Astro.locals.runtime` with `import { env } from "
 This package includes [agent skills](https://github.com/vercel-labs/skills) that teach coding agents (Claude Code, Codex, Cursor and others) how to set up, migrate to and troubleshoot this adapter:
 
 ```sh
-npx skills add otnc/astro-adapter-cloudflare-pages
+npx skills add betterlib/astro-adapter-cloudflare-pages
 ```
 
 They are also shipped in the npm package under `node_modules/astro-adapter-cloudflare-pages/skills/`.
