@@ -1,6 +1,6 @@
 # Notes on the `cf` CLI and life after Wrangler
 
-Cloudflare's [`cf`](https://www.npmjs.com/package/cf) CLI is presented as the next version of Wrangler. This file records what it can and cannot do for Cloudflare Pages, and how the adapter can keep working if Wrangler stops being an option. Checked with `cf@1.0.0-beta.17` and the official docs on 2026-10-15, and again with `cf@1.0.0-rc.2` (the latest release) on 2026-11-21, which gave the same answers.
+Cloudflare's [`cf`](https://www.npmjs.com/package/cf) CLI is presented as the next version of Wrangler. This file records what it can and cannot do for Cloudflare Pages, and how the adapter can keep working if Wrangler stops being an option. Checked with `cf@1.0.0-beta.17` and the official docs on 2026-10-15, again with `cf@1.0.0-rc.2` on 2026-11-21, and with `cf@1.2.0` (the latest release) on 2026-12-19, which gave the same answers. In 1.2.0, `cf pages deploy` still only prints "Legacy Pages is not supported in `cf`" and points to `cf deploy`, and the package still exports only the CLI entry (`CliExit`, `buildCli`, `main`, `runMain`) and the config helpers.
 
 ## Findings
 
@@ -18,7 +18,7 @@ Cloudflare's [`cf`](https://www.npmjs.com/package/cf) CLI is presented as the ne
 
 ## What the adapter does today
 
-- `cf` is an optional peer dependency (`>=0.0.4 <1.0.0 || ^1.0.0-beta.0`): every release of Cloudflare's CLI from 0.0.4, the first one, through the 1.0.0 betas and release candidates and 1.x. The adapter never imports `cf`, so the range only keeps npm from rejecting any of them. `cloudflare.config.ts` exists from 0.7.0 (see [compat-notes.md](./compat-notes.md)).
+- `cf` is an optional peer dependency (`>=0.0.4 <1.0.0 || ^1.0.0-0 || >=1`): every release of Cloudflare's CLI from 0.0.4, the first one, through the 1.0.0 betas and release candidates, 1.x and later majors. The adapter never imports `cf`, so the range only keeps npm from rejecting any of them. `cloudflare.config.ts` exists from 0.7.0 (see [compat-notes.md](./compat-notes.md)).
 - The `tool` option (`"auto"` by default) picks `cf` when a `cloudflare.config.*` file exists, and the adapter watches that file in `astro dev`.
 - `astro dev` uses Wrangler's `getPlatformProxy()` for bindings. Bindings declared only in `cloudflare.config.*` are not available in development, and the adapter warns about it.
 - Deployment needs Wrangler (`wrangler pages deploy`) or the Pages Git integration, which builds and deploys in Cloudflare without any CLI on the user's side.
