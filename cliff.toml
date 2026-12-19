@@ -9,7 +9,7 @@ header = """
 All notable changes to this project are documented here. This file is generated from commit messages by [git-cliff](https://git-cliff.org) when the `release` workflow runs.
 """
 body = """
-{% if version %}## [{{ version | trim_start_matches(pat="v") }}](https://github.com/otnc/astro-adapter-cloudflare-pages/releases/tag/{{ version }}) - {{ timestamp | date(format="%Y-%m-%d") }}{% else %}## Unreleased{% endif %}
+{% if version %}## [{{ version | trim_start_matches(pat="v") }}](https://github.com/betterlib/astro-adapter-cloudflare-pages/releases/tag/{{ version }}) - {{ timestamp | date(format="%Y-%m-%d") }}{% else %}## Unreleased{% endif %}
 {% for group, commits in commits | group_by(attribute="group") %}
 ### {{ group | striptags | trim | upper_first }}
 
@@ -22,9 +22,9 @@ footer = """
 {% for release in releases -%}
 {% if release.version -%}
 {% if release.previous.version -%}
-[{{ release.version | trim_start_matches(pat="v") }}]: https://github.com/otnc/astro-adapter-cloudflare-pages/compare/{{ release.previous.version }}...{{ release.version }}
+[{{ release.version | trim_start_matches(pat="v") }}]: https://github.com/betterlib/astro-adapter-cloudflare-pages/compare/{{ release.previous.version }}...{{ release.version }}
 {% else -%}
-[{{ release.version | trim_start_matches(pat="v") }}]: https://github.com/otnc/astro-adapter-cloudflare-pages/releases/tag/{{ release.version }}
+[{{ release.version | trim_start_matches(pat="v") }}]: https://github.com/betterlib/astro-adapter-cloudflare-pages/releases/tag/{{ release.version }}
 {% endif -%}
 {% endif -%}
 {% endfor -%}

@@ -8,7 +8,7 @@
 // The logger is Astro's, which adds the adapter name and handles colors and the terminal. A second logging library would only make the output differ from Astro's.
 
 const ISSUES_URL =
-  "https://github.com/otnc/astro-adapter-cloudflare-pages/issues";
+  "https://github.com/betterlib/astro-adapter-cloudflare-pages/issues";
 
 export const messages = {
   passThroughUnsupported:

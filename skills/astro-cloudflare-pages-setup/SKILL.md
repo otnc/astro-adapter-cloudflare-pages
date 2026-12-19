@@ -51,4 +51,4 @@ Install and configure `astro-adapter-cloudflare-pages`, an unofficial, community
 10. If Wrangler is not an option, `tool: "miniflare"` runs `astro dev` with Miniflare instead (`npm install --save-dev miniflare`), with bindings in `platformProxy.miniflare`; see the README section "Without Wrangler". `astro preview` also serves the build in Miniflare with those bindings. The build output runs in Miniflare, which is useful for tests.
 11. If the user asks for the `cf` CLI, explain that `cf` does not deploy to Cloudflare Pages (its `cf pages deploy` only refers to Wrangler or to Workers). Deploy with Wrangler or the Pages Git integration.
 
-Options and the feature support table are in the package README (`node_modules/astro-adapter-cloudflare-pages/README.md`). Tested versions are listed in https://github.com/otnc/astro-adapter-cloudflare-pages/blob/main/docs/compat-notes.md.
+Options and the feature support table are in the package README (`node_modules/astro-adapter-cloudflare-pages/README.md`). Tested versions are listed in https://github.com/betterlib/astro-adapter-cloudflare-pages/blob/main/docs/compat-notes.md.

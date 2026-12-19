@@ -2,7 +2,7 @@
 
 ## Reporting a vulnerability
 
-Please do not report security problems in public issues or pull requests. Use GitHub's [private vulnerability reporting](https://github.com/otnc/astro-adapter-cloudflare-pages/security/advisories/new) instead.
+Please do not report security problems in public issues or pull requests. Use GitHub's [private vulnerability reporting](https://github.com/betterlib/astro-adapter-cloudflare-pages/security/advisories/new) instead.
 
 A useful report includes:
 
