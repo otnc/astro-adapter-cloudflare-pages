@@ -1,9 +1,9 @@
 name: pr-title
 
 # Pull requests are squash-merged, so the title becomes the commit message on main. This checks it with the same commitlint config as the commit-msg hook.
-# pull_request_target checks out the base branch, so the config and dependencies come from main, never from the pull request.
+# The organization blocks pull_request_target on public repositories by default. This job needs no secrets and only reads contents, so pull_request is enough.
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, edited, reopened, synchronize]
 
 permissions:
